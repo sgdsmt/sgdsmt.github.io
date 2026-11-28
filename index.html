@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seigmund "Seig" Desamito – Portfolio</title>
+<meta name="description" content="Seig Desamito: executive assistant, events and hospitality, DJ and music producer. BS Computer Science, De La Salle University.">
+<meta property="og:title" content="Seigmund &quot;Seig&quot; Desamito – Portfolio">
+<meta property="og:description" content="Executive assistant, events and hospitality, DJ and music producer.">
+<meta property="og:image" content="images/seig.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root { --accent: #0B6E4F; --ink: #16181D; --body: #3A3F47; --muted: #5A606A; --line: #E3E5E0; --bg: #F7F7F5; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: Inter, system-ui, sans-serif; }
+h1, h2, h3, p { margin: 0; }
+img { max-width: 100%; display: block; }
+a { color: var(--accent); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.display { font-family: 'Space Grotesk', sans-serif; }
+
+nav { position: sticky; top: 0; z-index: 10; background: rgba(247,247,245,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+nav .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-top: 16px; padding-bottom: 16px; }
+nav .brand { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; color: var(--ink); text-decoration: none; }
+nav .links { display: flex; flex-wrap: wrap; gap: 24px; font-weight: 500; }
+nav .links a { color: var(--body); text-decoration: none; }
+nav .links a:hover { color: var(--accent); }
+
+.hero { background: var(--accent); color: #fff; }
+.hero .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 88px; padding-bottom: 80px; }
+.hero .text { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.eyebrow { font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85; }
+.hero h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.05; font-weight: 700; }
+.hero .title { font-size: 21px; line-height: 1.5; opacity: 0.95; }
+.hero .school { font-size: 16px; opacity: 0.85; line-height: 1.5; }
+.btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
+.btn { font-weight: 600; font-size: 16px; padding: 14px 22px; border-radius: 999px; text-decoration: none; border: 1.5px solid rgba(255,255,255,0.8); color: #fff; }
+.btn.solid { background: #fff; color: var(--ink); border-color: #fff; }
+.btn:hover { opacity: 0.9; }
+.hero .photo { flex: 1 1 260px; display: flex; justify-content: center; }
+.hero .photo img { width: min(280px, 70vw); height: min(280px, 70vw); border-radius: 50%; object-fit: cover; border: 4px solid rgba(255,255,255,0.85); }
+
+main .wrap { display: flex; flex-direction: column; gap: 80px; padding-top: 72px; padding-bottom: 72px; }
+h2 { font-family: 'Space Grotesk', sans-serif; font-size: 34px; }
+
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px; }
+.stat { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 28px; display: flex; flex-direction: column; gap: 6px; }
+.stat .num { font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 700; color: var(--accent); }
+.stat .label { font-size: 16px; line-height: 1.5; color: var(--body); }
+
+.about { display: flex; flex-wrap: wrap; gap: 48px; }
+.about .bio { flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.about .bio p { font-size: 18px; line-height: 1.7; color: var(--body); }
+.about .skills { flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px; }
+.group { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-top: 8px; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0; }
+.chips li { background: #fff; border: 1px solid #D9DCD6; border-radius: 999px; padding: 8px 14px; font-size: 15px; font-weight: 500; }
+
+.work { display: flex; flex-direction: column; gap: 28px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 28px; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+.card img { width: 100%; height: 240px; object-fit: cover; }
+.card img.contain { object-fit: contain; background: #0C1014; }
+.card .body { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 8px; }
+.card .tag { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.card h3 { font-family: 'Space Grotesk', sans-serif; font-size: 22px; line-height: 1.25; }
+.card .role { font-size: 14px; color: var(--muted); }
+.card .role strong { color: var(--ink); }
+.card .desc { font-size: 15px; line-height: 1.6; color: var(--body); }
+
+footer { background: var(--ink); color: #fff; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; padding-top: 64px; padding-bottom: 64px; }
+footer .cta { flex: 1 1 320px; display: flex; flex-direction: column; gap: 10px; }
+footer .cta p { font-size: 17px; color: #C9CCD1; }
+footer .contact { flex: 1 1 280px; display: flex; flex-direction: column; gap: 10px; font-size: 17px; }
+footer .contact a { color: #fff; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Seig Desamito</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="text">
+      <p class="eyebrow">Hi, I'm Seig</p>
+      <h1 class="display">Seigmund Desamito</h1>
+      <p class="title">Personal &amp; Executive Assistant · Events &amp; Hospitality · DJ &amp; Music Producer</p>
+      <p class="school">BS Computer Science, major in Network &amp; Information Security · De La Salle University · Dean's Lister</p>
+      <div class="btns">
+        <a class="btn solid" href="mailto:hctrdsmt@gmail.com">Email me</a>
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn" href="https://www.linkedin.com/in/hector-desamito" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/sgdsmt" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="images/seig.jpg" alt="Seigmund Desamito">
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <section class="stats" aria-label="Highlights">
+      <div class="stat"><p class="num">Layaw Makati</p><p class="label">₱80,000+ raised for charity, a 287-guest fundraiser, and 2,000+ Instagram followers</p></div>
+      <div class="stat"><p class="num">3 businesses</p><p class="label">supported across Makati’s hospitality scene</p></div>
+      <div class="stat"><p class="num">2+ years</p><p class="label">of work experience as a working student since 2024</p></div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="bio">
+        <h2>About me</h2>
+        <p>I keep things organized and on time. I've handled clients and client meetings, managed emails and calendars, and helped run day-to-day business operations. As executive assistant to John Fredmarc, I also oversaw the construction of Layaw Makati: checking progress, solving problems as they came up, and making sure everything went smoothly. I'm a graduating Computer Science student and Dean's Lister at DLSU, and I've been a working student since my 2nd year, so I know how to juggle a lot and still deliver. Outside work, I plan, host and DJ events.</p>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 16px 0 0">Education</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 14px">
+<div style="background: #FFFFFF; border: 1px solid #E3E5E0; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 14px; color: var(--accent); font-weight: 600">2023 – present · Dean’s Lister</p><p style="font-size: 16px; font-weight: 600; color: #16181D">De La Salle University – Manila</p><p style="font-size: 15px; line-height: 1.55; color: #3A3F47">BS Computer Science, major in Network &amp; Information Security</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E5E0; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 14px; color: var(--accent); font-weight: 600">Graduated 2023 · With High Honors</p><p style="font-size: 16px; font-weight: 600; color: #16181D">Angeles City Science High School</p><p style="font-size: 15px; line-height: 1.55; color: #3A3F47">Science, Technology, Engineering &amp; Mathematics (STEM)</p></div>
+</div>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; margin: 16px 0 0">Projects</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 14px">
+<div style="background: #FFFFFF; border: 1px solid #E3E5E0; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 14px; color: var(--accent); font-weight: 600">Freelance · Australian client</p><p style="font-size: 16px; font-weight: 600; color: #16181D">AI Scheduling &amp; Phone System</p><p style="font-size: 15px; line-height: 1.55; color: #3A3F47">Built a system that answers client calls and confirms bookings automatically. JavaScript, MongoDB, API integrations.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E5E0; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 14px; color: var(--accent); font-weight: 600">Team web app</p><p style="font-size: 16px; font-weight: 600; color: #16181D">SKK Events &amp; Members System</p><p style="font-size: 15px; line-height: 1.55; color: #3A3F47">Events calendar, member search, admin reports and queued mass emails. Node.js, Express, MongoDB, Redis.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E3E5E0; border-radius: 14px; padding: 18px 20px; display: flex; flex-direction: column; gap: 4px"><p style="font-size: 14px; color: var(--accent); font-weight: 600">Distributed system</p><p style="font-size: 16px; font-weight: 600; color: #16181D">miniSplunk Log Analytics</p><p style="font-size: 15px; line-height: 1.55; color: #3A3F47">Ingests and searches syslogs across a sharded MongoDB cluster with RabbitMQ workers. Python, Docker.</p></div>
+</div>
+      </div>
+      <div class="skills">
+        <h2>Skills</h2>
+        <p class="group">Assistant &amp; events</p>
+        <ul class="chips">
+          <li>Personal / executive assistance</li>
+          <li>Client handling</li>
+          <li>Client meetings</li>
+          <li>Email management</li>
+          <li>Scheduling</li>
+          <li>Reservation inquiries</li>
+          <li>Bookkeeping</li>
+          <li>Project oversight</li>
+          <li>Event planning</li>
+          <li>Event hosting</li>
+          <li>DJing</li>
+          <li>Music production</li>
+          <li>Live instruments</li>
+          <li>Video editing</li>
+        </ul>
+        <p class="group">Software development</p>
+        <ul class="chips">
+          <li>Python</li>
+          <li>JavaScript</li>
+          <li>Java</li>
+          <li>C</li>
+          <li>HTML / CSS</li>
+          <li>Node.js</li>
+          <li>Express</li>
+          <li>React</li>
+          <li>MongoDB</li>
+          <li>Redis</li>
+          <li>RabbitMQ</li>
+          <li>Docker</li>
+          <li>Git / GitHub</li>
+          <li>Jest</li>
+          <li>Threat modeling</li>
+          <li>Authentication &amp; access control</li>
+          <li>Log analysis</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <h2>Experience &amp; work</h2>
+      <div class="cards">
+
+        <article class="card">
+          <img class="contain" src="images/jfm.png" alt="John Fredmarc's Instagram profile">
+          <div class="body">
+            <p class="tag">Executive Assistant</p>
+            <h3>Executive Assistant to John Fredmarc</h3>
+            <p class="role"><strong>Role:</strong> Executive assistant</p>
+            <p class="desc">Managed his calendar, emails and meetings: sent reminders, joined every meeting and took the minutes. Oversaw the construction of Layaw Makati, solved problems on site and made sure everything went smoothly. Also tracked expenses, partnerships and bookkeeping.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/business.jpg" alt="Layaw Makati and Sweeney Todd Instagram profiles" style="background:#0C0E12">
+          <div class="body">
+            <p class="tag">Business Operations</p>
+            <h3>Layaw Makati, Sweeney Todd &amp; Vine</h3>
+            <p class="role"><strong>Role:</strong> Operations &amp; social media</p>
+            <p class="desc">Most of my experience comes from Layaw Makati in Poblacion, where I handled clients, scheduling and reservation inquiries. I also managed social media for Sweeney Todd at SM Jazz and helped reopen Vine in Salcedo, Makati.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/knock-twice.jpg" alt="Guests at Knock Twice" style="object-position:center 40%">
+          <div class="body">
+            <p class="tag">Charity Fundraiser</p>
+            <h3>Knock Twice at Layaw Makati</h3>
+            <p class="role"><strong>Role:</strong> Event organizer &amp; DJ</p>
+            <p class="desc">Organized and DJed a fundraiser for charity on October 27, 2026. It raised over ₱80,000 and drew 287 guests.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/layaw-monthly.jpg" alt="Crowd at a Layaw Makati monthly event" style="object-position:center 55%">
+          <div class="body">
+            <p class="tag">Events &amp; Hosting</p>
+            <h3>Layaw Makati Monthly Events</h3>
+            <p class="role"><strong>Role:</strong> Host &amp; DJ</p>
+            <p class="desc">Hosts and DJs events at Layaw Makati every month. Helped grow its social media to 2,000+ followers.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/recording.jpg" alt="Live recording session" style="object-position:center 35%">
+          <div class="body">
+            <p class="tag">Music Production</p>
+            <h3>Live Recording Sessions with WCOPA</h3>
+            <p class="role"><strong>Role:</strong> Music production</p>
+            <p class="desc">Joined live recording sessions with John Fredmarc and World Championship of Performing Arts reps, working with multiple artists. Some projects are under NDA.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/asap.jpg" alt="Group photo on the ASAP set">
+          <div class="body">
+            <p class="tag">Live Performance</p>
+            <h3>ASAP, ABS-CBN</h3>
+            <p class="role"><strong>Role:</strong> Musician</p>
+            <p class="desc">Played live on ASAP in 2025. Also plays instruments at gigs around Metro Manila.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Let's work together</h2>
+      <p>Available for part-time and project-based work.</p>
+    </div>
+    <div class="contact">
+      <a href="mailto:hctrdsmt@gmail.com">hctrdsmt@gmail.com</a>
+      <a href="tel:+639696422965">0969 642 2965</a>
+      <a href="https://www.instagram.com/seig_dsmt/" target="_blank" rel="noopener">Instagram: @seig_dsmt</a>
+      <a href="https://www.linkedin.com/in/hector-desamito" target="_blank" rel="noopener">LinkedIn: hector-desamito</a>
+      <a href="https://github.com/sgdsmt" target="_blank" rel="noopener">GitHub: sgdsmt</a>
+      <a href="https://www.facebook.com/hector.desamito" target="_blank" rel="noopener">Facebook: Seigmund Desamito</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
